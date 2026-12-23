@@ -109,8 +109,8 @@ function Footer() {
           <span>{siteConfig.brand}</span>
         </a>
         <p>
-          IPTV Premium pour la France, avec un design moderne, des offres configurables et une
-          presentation claire.
+          IPTV Premium pour la France : packs Basique et Premium de 1 a 24 mois, pour 1, 2 ou 3
+          appareils.
         </p>
       </div>
       <div className="footer-links">
@@ -120,10 +120,9 @@ function Footer() {
         <a href="/mentions-legales">Mentions legales</a>
         <a href="/conditions-generales">Conditions generales</a>
         <a href="/confidentialite">Confidentialite</a>
-        <a href="/sitemap">Plan du site</a>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 {siteConfig.brand}</span>
+        <span>© 2027 {siteConfig.brand}</span>
         <span>{siteConfig.domain.replace("https://", "")}</span>
       </div>
     </footer>

@@ -39,14 +39,14 @@ const sourceIndex = `<!doctype html>
       .static-fallback-card span { color: #c2cce0; }
       .static-fallback-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
       .static-fallback a { display: inline-block; padding: 12px 18px; border: 1px solid rgba(238, 244, 255, .28); border-radius: 8px; color: #fff; font-weight: 700; text-decoration: none; }
-      .static-fallback a:first-child { border-color: #ff4565; background: #f23858; }
+      .static-fallback a:first-child { border-color: #ff4565; background: #c61f3a; }
     </style>
   </head>
   <body class="static-fallback-body">
     <div id="root">
       <main class="static-fallback">
         <span class="static-fallback-kicker">IPTV premium en France</span>
-        <h1>Mon IPTV Premium</h1>
+        <h1>IPTV Premium – une experience au style international.</h1>
         <p>
           Decouvrez des offres IPTV premium avec packs Basique et Premium, options pour 1, 2 ou 3 appareils,
           et durees de 1 a 24 mois.

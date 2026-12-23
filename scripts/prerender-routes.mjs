@@ -36,6 +36,7 @@ function updateHead(html, route) {
     .replace(/<meta property="og:title" content=".*?" \/>/s, `<meta property="og:title" content="${title}" />`)
     .replace(/<meta property="og:description" content=".*?" \/>/s, `<meta property="og:description" content="${description}" />`)
     .replace(/<meta property="og:url" content=".*?" \/>/s, `<meta property="og:url" content="${url}" />`)
+    .replace(/<h1>.*?<\/h1>/s, `<h1>${escapeHtml(route.h1)}</h1>`)
     .replace(/<meta name="twitter:title" content=".*?" \/>/s, "")
     .replace(/<meta name="twitter:description" content=".*?" \/>/s, "");
 

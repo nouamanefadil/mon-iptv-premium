@@ -17,10 +17,10 @@ export const siteConfig = {
   brand: "Mon IPTV Premium",
   domain: "https://moniptvpremium.fr",
   seoTitle: "IPTV Premium France | Abonnement IPTV HD et 4K",
-  keyword: "iptv premium",
+  keyword: "IPTV Premium",
   country: "France",
   ctaPlaceholder: "#contactez-nous",
-  whatsapp: "+447988593885",
+  whatsapp: "+33756755871",
   email: "contact@moniptvpremium.fr"
 };
 
@@ -33,6 +33,7 @@ export const navItems = [
   { label: "Accueil", href: "/" },
   { label: "Tarifs", href: "/tarifs" },
   { label: "Abonnement IPTV", href: "/abonnement-iptv" },
+  { label: "Blog", href: "/blog" },
   { label: "A propos", href: "/a-propos-de-nous" },
   { label: "Contact", href: "/contactez-nous" }
 ];
@@ -48,32 +49,32 @@ export const features = [
   {
     icon: Tv,
     title: "Experience TV premium",
-    text: "Une interface claire pour presenter vos offres IPTV premium avec un positionnement haut de gamme et credible."
+    text: "Retrouvez le sport, le cinema, les series et les programmes famille dans une interface claire."
   },
   {
     icon: Signal,
     title: "Lecture fluide",
-    text: "Une promesse axee sur la stabilite, la qualite HD/4K et une experience simple pour les foyers en France."
+    text: "Une experience orientee stabilite, en HD ou 4K selon le contenu et votre connexion."
   },
   {
     icon: MonitorSmartphone,
     title: "Tous vos ecrans",
-    text: "Smart TV, mobile, tablette, ordinateur et box connectee: les sections restent generiques et sans marque protegee."
+    text: "Regardez sur Smart TV, mobile, tablette, ordinateur ou box connectee, avec 1, 2 ou 3 appareils selon votre pack."
   },
   {
     icon: Headphones,
     title: "Support rassurant",
-    text: "Un parcours qui met en avant l'accompagnement, les conseils d'installation et la reactivite du service."
+    text: "Nous vous accompagnons pour choisir votre pack et l'installer sur votre appareil."
   },
   {
     icon: ShieldCheck,
-    title: "Presentation fiable",
-    text: "Des messages sobres, sans promesses irrealisables, pour inspirer confiance avant l'achat."
+    title: "Prix transparents",
+    text: "Les tarifs sont affiches par duree et par nombre d'appareils, pour savoir ce que vous payez avant de commander."
   },
   {
     icon: Sparkles,
-    title: "Design international",
-    text: "Royal Red, Luxury Blue, mouvement 3D subtil et finitions premium pour sortir du style IPTV banal."
+    title: "Commande simple",
+    text: "Choisissez votre pack, cliquez sur Commander et envoyez votre demande directement sur WhatsApp."
   }
 ];
 
@@ -87,7 +88,7 @@ export const categories = [
   },
   {
     title: "Cinema",
-    text: "Films, nouveautes et classiques presentes sans affiche ni marque protegee.",
+    text: "Films, nouveautes et classiques pour vos soirees a la maison.",
     tone: "blue",
     image: "/category-images/cinema.jpg",
     alt: "Illustration IPTV premium cinema avec ecran et ambiance home cinema"
@@ -205,9 +206,9 @@ export const faqs = [
       "Oui. Les cartes affichent les tarifs Basique et Premium selon la duree choisie et le nombre d'appareils."
   },
   {
-    question: "Le site utilise-t-il des marques protegees ?",
+    question: "Quels appareils sont compatibles ?",
     answer:
-      "Non. Le contenu reste volontairement generique: sport, cinema, series, famille, actualites et international, sans logos ni noms de plateformes."
+      "Smart TV, mobile, tablette, ordinateur, box TV et navigateur compatible. Vous pouvez choisir un pack pour 1, 2 ou 3 appareils."
   },
   {
     question: "Comment contacter le service ?",
@@ -226,7 +227,7 @@ export const blogPosts = [
   },
   {
     title: "Installer une application IPTV sur vos appareils",
-    excerpt: "Un futur guide simple pour comprendre les etapes sans vocabulaire technique inutile.",
+    excerpt: "Les etapes essentielles, expliquees sans vocabulaire technique inutile.",
     tag: "Installation"
   },
   {
@@ -237,10 +238,10 @@ export const blogPosts = [
 ];
 
 export const trustBullets = [
-  "Site pense pour le marche francais",
-  "Design original sans actifs copies",
-  "Structure SEO prete pour moniptvpremium.fr",
-  "Prix et WhatsApp modifiables plus tard"
+  "Packs de 1 a 24 mois",
+  "1, 2 ou 3 appareils au choix",
+  "Tarifs affiches avant de commander",
+  "Commande et contact sur WhatsApp"
 ];
 
 export const aboutValues = [

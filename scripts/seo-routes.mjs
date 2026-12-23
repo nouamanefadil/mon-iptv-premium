@@ -18,7 +18,7 @@ const organizationSchema = {
   },
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+447988593885",
+    telephone: "+33756755871",
     contactType: "customer support",
     areaServed: "France",
     availableLanguage: ["fr"]
@@ -147,6 +147,7 @@ export const routes = [
   {
     path: "/",
     title: "IPTV Premium France | Abonnement IPTV HD et 4K",
+    h1: "IPTV Premium – une experience au style international.",
     description:
       "Decouvrez Mon IPTV Premium, une offre IPTV premium en France avec packs flexibles, compatibilite multi-appareils, support client et commande rapide via WhatsApp.",
     schema: [organizationSchema, iptvServiceSchema, faqSchema],
@@ -155,6 +156,7 @@ export const routes = [
   {
     path: "/tarifs",
     title: `Tarifs IPTV Premium | ${site.brand}`,
+    h1: "Tarifs IPTV Premium",
     description:
       "Tarifs IPTV Premium en France: offres Basique et Premium selon la duree et le nombre d'appareils pour Mon IPTV Premium.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Tarifs", path: "/tarifs" }])],
@@ -163,6 +165,7 @@ export const routes = [
   {
     path: "/abonnement-iptv",
     title: `Abonnement IPTV Premium France | ${site.brand}`,
+    h1: "Abonnement IPTV premium pour la France",
     description:
       "Choisissez un abonnement IPTV premium en France avec une experience stable, compatible multi-appareils, packs Basique ou Premium et accompagnement simple.",
     schema: [
@@ -176,6 +179,7 @@ export const routes = [
   {
     path: "/contactez-nous",
     title: `Contactez-nous | ${site.brand}`,
+    h1: "Contact IPTV Premium – contactez-nous",
     description: "Contactez Mon IPTV Premium pour une demande d'information, un essai ou une commande via WhatsApp.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Contactez-nous", path: "/contactez-nous" }])],
     priority: "0.7"
@@ -183,6 +187,7 @@ export const routes = [
   {
     path: "/a-propos-de-nous",
     title: `A propos de nous | ${site.brand}`,
+    h1: "Mon IPTV Premium – une marque pensee pour inspirer confiance",
     description: "A propos de Mon IPTV Premium: une marque IPTV premium orientee clarte, design international et experience France.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "A propos", path: "/a-propos-de-nous" }])],
     priority: "0.7"
@@ -190,6 +195,7 @@ export const routes = [
   {
     path: "/blog",
     title: `Blog IPTV Premium | ${site.brand}`,
+    h1: "Blog IPTV Premium – guides et conseils",
     description: "Blog IPTV Premium: guides, conseils et articles pour comprendre l'IPTV premium en France.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Blog", path: "/blog" }])],
     priority: "0.6"
@@ -197,6 +203,7 @@ export const routes = [
   {
     path: "/mentions-legales",
     title: `Mentions legales | ${site.brand}`,
+    h1: "Mentions legales",
     description: "Informations legales de Mon IPTV Premium.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Mentions legales", path: "/mentions-legales" }])],
     priority: "0.3"
@@ -204,6 +211,7 @@ export const routes = [
   {
     path: "/conditions-generales",
     title: `Conditions generales | ${site.brand}`,
+    h1: "Conditions generales",
     description: "Conditions generales applicables a l'utilisation du site et aux offres Mon IPTV Premium.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Conditions generales", path: "/conditions-generales" }])],
     priority: "0.3"
@@ -211,6 +219,7 @@ export const routes = [
   {
     path: "/confidentialite",
     title: `Politique de confidentialite | ${site.brand}`,
+    h1: "Politique de confidentialite",
     description: "Politique de confidentialite expliquant comment Mon IPTV Premium traite les donnees personnelles des visiteurs.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Confidentialite", path: "/confidentialite" }])],
     priority: "0.3"
@@ -218,6 +227,7 @@ export const routes = [
   {
     path: "/sitemap",
     title: `Plan du site | ${site.brand}`,
+    h1: "Plan du site",
     description:
       "Plan du site Mon IPTV Premium: acces rapide aux pages principales, aux offres IPTV, au contact et aux informations legales.",
     schema: [organizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Plan du site", path: "/sitemap" }]), sitemapSchema],
@@ -228,6 +238,7 @@ export const routes = [
 export const notFoundRoute = {
   path: "/404",
   title: `Page introuvable | ${site.brand}`,
+  h1: "Page introuvable",
   description: "Page introuvable.",
   robots: "noindex, follow",
   schema: [organizationSchema]

@@ -23,7 +23,7 @@ const descriptions = {
   tarifs: "Tarifs IPTV Premium en France: offres Basique et Premium selon la duree et le nombre d'appareils pour Mon IPTV Premium.",
   abonnement:
     "Choisissez un abonnement IPTV premium en France avec une experience stable, compatible multi-appareils, packs Basique ou Premium et accompagnement simple.",
-  contact: "Contactez Mon IPTV Premium pour une demande d'information ou un essai. WhatsApp et tarifs seront ajoutes prochainement.",
+  contact: "Contactez Mon IPTV Premium pour une demande d'information, un essai ou une commande via WhatsApp.",
   about: "A propos de Mon IPTV Premium: une marque IPTV premium orientee clarte, design international et experience France.",
   blog: "Blog IPTV Premium: guides, conseils et articles pour comprendre l'IPTV premium en France.",
   legal: "Informations legales de Mon IPTV Premium.",
@@ -70,15 +70,15 @@ const sitemapGroups = [
     title: "Pages principales",
     text: "Les entrees essentielles du site pour decouvrir la marque, les offres et le contact.",
     links: [
-      { label: "Accueil", href: "/", note: "Presentation premium et acces rapide aux offres" },
+      { label: "Accueil", href: "/", note: "Decouvrir le service et les offres" },
       { label: "Tarifs IPTV Premium", href: "/tarifs", note: "Packs Basique et Premium par duree et appareil" },
-      { label: "Abonnement IPTV", href: "/abonnement-iptv", note: "Page SEO dediee a l'intention abonnement IPTV" },
-      { label: "Contactez-nous", href: "/contactez-nous", note: "Formulaire visuel et lien WhatsApp" }
+      { label: "Abonnement IPTV", href: "/abonnement-iptv", note: "Guide pour choisir et commander votre abonnement" },
+      { label: "Contactez-nous", href: "/contactez-nous", note: "Formulaire de contact et WhatsApp" }
     ]
   },
   {
     title: "Confiance et contenu",
-    text: "Pages utiles pour comprendre le positionnement, les conseils et la transparence du service.",
+    text: "Pages utiles pour mieux connaitre le service et trouver des conseils.",
     links: [
       { label: "A propos de nous", href: "/a-propos-de-nous", note: "Valeurs, compatibilite et experience France" },
       { label: "Blog", href: "/blog", note: "Guides et articles autour de l'IPTV premium" }
@@ -135,19 +135,19 @@ function TarifsPage() {
       <PageHero eyebrow="Tarifs" title="Tarifs IPTV Premium" text="Comparez les offres Basique et Premium selon la duree choisie et le nombre d'appareils a connecter." />
       <PricingPreview full />
       <section className="section section-muted">
-        <SectionHeading eyebrow="Comparaison" title="Ce qui sera inclus dans chaque offre" />
+        <SectionHeading eyebrow="Comparaison" title="Tarifs IPTV Premium – ce qui est inclus dans chaque offre" />
         <div className="compare-box reveal">
           <div>Qualite HD/4K selon contenus</div>
           <div>Compatibilite multi-appareils</div>
           <div>Conseils d'installation</div>
-          <div>Support client configure plus tard</div>
+          <div>Support client</div>
         </div>
         <p className="section-note reveal">
           Pour comprendre quel pack choisir, consultez aussi le guide
           <a href="/abonnement-iptv"> abonnement IPTV premium France</a>.
         </p>
       </section>
-      <FAQSection />
+      <FAQSection keyword="Tarifs IPTV Premium" />
     </>
   );
 }
@@ -208,19 +208,18 @@ function AbonnementPage() {
               plusieurs appareils et un support client plus clair qu'une offre IPTV generique.
             </p>
           </div>
-          <h2>Pourquoi choisir un IPTV premium en France ?</h2>
+          <h2>Abonnement IPTV – pourquoi choisir un IPTV premium en France ?</h2>
           <p>
             Un abonnement IPTV premium doit offrir une experience stable, une compatibilite large,
             une qualite d'image adaptee a votre connexion et un accompagnement simple au moment de
-            l'installation. Mon IPTV Premium presente une offre iptv premium France avec une structure
-            lisible, des prix transparents et une commande rapide via WhatsApp.
+            l'installation. Mon IPTV Premium propose une offre iptv premium France avec des packs
+            lisibles, des prix transparents et une commande rapide via WhatsApp.
           </p>
           <p>
-            Pour le marche francais, la confiance vient aussi de la clarte: informations visibles,
-            pages legales, tarifs explicites, contact facilement accessible et contenus originaux sans
-            references de marques protegees.
+            Avant de commander, vous pouvez comparer les tarifs par duree et par nombre d'appareils,
+            consulter les conditions generales et nous poser vos questions sur WhatsApp.
           </p>
-          <h2>IPTV premium Basique ou Premium : quelle difference ?</h2>
+          <h2>Abonnement IPTV – Basique ou Premium : quelle difference ?</h2>
           <p>
             Les packs Basique conviennent aux utilisateurs qui veulent une offre iptv premium simple,
             orientee HD et installation accompagnee. Les packs Premium ajoutent une experience HD et 4K
@@ -231,19 +230,19 @@ function AbonnementPage() {
             <li>Premium: recommande pour profiter d'un IPTV HD 4K et d'un confort plus avance.</li>
             <li>Multi-appareils: choisissez 1, 2 ou 3 appareils selon votre foyer.</li>
           </ul>
-          <h2>Compatibilite : Smart TV, mobile, tablette, ordinateur</h2>
+          <h2>Abonnement IPTV – compatibilite Smart TV, mobile, tablette, ordinateur</h2>
           <p>
-            L'offre est presentee pour une utilisation multi-ecrans: Smart TV, mobile, tablette,
+            L'offre convient a une utilisation multi-ecrans: Smart TV, mobile, tablette,
             ordinateur, box TV ou navigateur compatible. Cette approche iptv multi-appareils permet de
             choisir le pack qui correspond a votre usage reel.
           </p>
-          <h2>Comment commander votre abonnement IPTV premium</h2>
+          <h2>Abonnement IPTV – comment commander votre pack premium</h2>
           <ol>
             <li>Comparez les <a href="/tarifs">tarifs IPTV premium</a> selon la duree et le nombre d'appareils.</li>
             <li>Choisissez Basique ou Premium, par exemple un iptv premium 12 mois si vous voulez un bon equilibre.</li>
             <li>Cliquez sur Commander pour envoyer votre pack directement sur WhatsApp.</li>
           </ol>
-          <h2>Questions frequentes sur IPTV premium</h2>
+          <h2>Abonnement IPTV – questions frequentes</h2>
           <p>
             Vous pouvez consulter la FAQ plus bas pour verifier les points essentiels avant de commander:
             prix, compatibilite, support et fonctionnement general. Pour une question specifique,
@@ -258,12 +257,12 @@ function AbonnementPage() {
             ))}
           </div>
         </div>
-        <TrustSection />
+        <TrustSection keyword="Abonnement IPTV" />
       </section>
       <section className="section section-muted">
         <SectionHeading
           eyebrow="Choix rapide"
-          title="Trouver le bon pack IPTV premium"
+          title="Abonnement IPTV – trouver le bon pack premium"
           text="Les offres sont organisees pour comparer vite la duree, le nombre d'appareils et le niveau Basique ou Premium."
         />
         <div className="grid features-grid">
@@ -281,9 +280,9 @@ function AbonnementPage() {
           </article>
         </div>
       </section>
-      <FeatureGrid />
-      <StepsSection />
-      <FinalCTA />
+      <FeatureGrid keyword="Abonnement IPTV" />
+      <StepsSection keyword="Abonnement IPTV" />
+      <FinalCTA keyword="Abonnement IPTV" />
     </>
   );
 }
@@ -313,8 +312,8 @@ function AboutPage() {
       />
       <PageHero
         eyebrow="A propos"
-        title="Une marque IPTV premium pensee pour inspirer confiance"
-        text="Mon IPTV Premium met l'accent sur la clarte, la qualite de presentation et une experience adaptee au public francais."
+        title={`${siteConfig.brand} – une marque pensee pour inspirer confiance`}
+        text="Mon IPTV Premium met l'accent sur la clarte des offres, la simplicite de commande et l'accompagnement des foyers en France."
       />
       <section className="section">
         <div className="grid features-grid">
@@ -327,8 +326,8 @@ function AboutPage() {
           ))}
         </div>
       </section>
-      <DevicesSection />
-      <FinalCTA />
+      <DevicesSection keyword={siteConfig.brand} />
+      <FinalCTA keyword={siteConfig.brand} />
     </>
   );
 }
@@ -342,7 +341,7 @@ function BlogPage() {
         path="/blog"
         schema={[baseOrganizationSchema, breadcrumbSchema([{ name: "Accueil", path: "/" }, { name: "Blog", path: "/blog" }])]}
       />
-      <PageHero eyebrow="Blog" title="Guides IPTV Premium" text="Une base editoriale prete pour publier des articles SEO autour de l'IPTV premium en France." />
+      <PageHero eyebrow="Blog" title="Blog IPTV Premium – guides et conseils" text="Des conseils pour choisir, installer et utiliser votre IPTV premium en France." />
       <section className="section">
         <div className="blog-grid">
           {blogPosts.map((post) => (
@@ -388,7 +387,7 @@ function SitemapPage() {
       <PageHero
         eyebrow="Sitemap"
         title="Plan du site"
-        text="Toutes les pages importantes de Mon IPTV Premium sont regroupees ici pour naviguer vite et verifier la structure du site."
+        text="Toutes les pages importantes de Mon IPTV Premium sont regroupees ici pour trouver vite ce que vous cherchez."
       />
       <section className="section sitemap-section">
         <div className="sitemap-grid">
@@ -397,7 +396,7 @@ function SitemapPage() {
               <div className="sitemap-card-head">
                 <span>{group.links.length}</span>
                 <div>
-                  <h2>{group.title}</h2>
+                  <h2>Plan du site – {group.title}</h2>
                   <p>{group.text}</p>
                 </div>
               </div>
@@ -414,8 +413,8 @@ function SitemapPage() {
         </div>
         <div className="sitemap-xml reveal">
           <div>
-            <span className="eyebrow">SEO</span>
-            <h2>Sitemap XML technique</h2>
+            <span className="eyebrow">XML</span>
+            <h2>Plan du site – sitemap XML technique</h2>
             <p>
               Pour Google et les moteurs de recherche, le fichier XML reste disponible separement.
             </p>
@@ -654,7 +653,7 @@ function LegalPage({ type }: { type: "mentions" | "conditions" | "confidentialit
       <section className="section legal-copy">
         {content.sections.map((section) => (
           <article className="legal-section reveal" key={section.heading}>
-            <h2>{section.heading}</h2>
+            <h2>{content.title} – {section.heading}</h2>
             {section.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}

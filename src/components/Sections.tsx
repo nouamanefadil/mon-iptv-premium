@@ -54,11 +54,11 @@ export function Hero() {
           IPTV premium en France
         </motion.span>
         <motion.h1 initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 }}>
-          Une experience <span>IPTV Premium</span> au style international.
+          <span>{siteConfig.keyword}</span> – une experience au style international.
         </motion.h1>
         <motion.p initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.16 }}>
-          {siteConfig.brand} presente vos offres IPTV avec une interface luxueuse, rapide et
-          concue pour convertir les visiteurs en France.
+          {siteConfig.brand} vous propose des packs IPTV en HD et 4K selon le contenu, compatibles
+          avec vos ecrans et simples a commander.
         </motion.p>
         <motion.div className="hero-actions" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.24 }}>
           <a className="btn btn-primary" href="/tarifs">
@@ -89,10 +89,10 @@ export function StatsBand() {
   );
 }
 
-export function FeatureGrid() {
+export function FeatureGrid({ keyword = siteConfig.keyword }: { keyword?: string }) {
   return (
     <section className="section">
-      <SectionHeading eyebrow="Pourquoi choisir ce site" title="Une presence premium, claire et rassurante" />
+      <SectionHeading eyebrow="Pourquoi nous choisir" title={`${keyword} – les avantages pour votre foyer`} />
       <div className="grid features-grid">
         {features.map((item) => (
           <motion.article className="feature-card reveal" key={item.title} whileHover={{ y: -8 }}>
@@ -109,7 +109,7 @@ export function FeatureGrid() {
 export function CategoryShowcase() {
   return (
     <section className="section section-muted">
-      <SectionHeading eyebrow="Catalogue" title="Des univers de contenu sans references protegees" />
+      <SectionHeading eyebrow="Catalogue" title={`${siteConfig.keyword} – sport, cinema, series et famille`} />
       <div className="category-grid">
         {categories.map((item) => (
           <article className={`category-card ${item.tone} reveal`} key={item.title}>
@@ -134,7 +134,7 @@ export function PricingPreview({ full = false }: { full?: boolean }) {
     <section className="section" id="tarifs">
       <SectionHeading
         eyebrow="Tarifs"
-        title={full ? "Choisissez une offre IPTV Premium" : "Packs IPTV Premium par duree"}
+        title={full ? "Tarifs IPTV Premium – choisissez votre offre" : `${siteConfig.keyword} – packs par duree`}
         text="Selectionnez Basique ou Premium, le nombre d'appareils, puis choisissez la duree adaptee a votre besoin."
       />
       <div className="pricing-quality-tabs" role="tablist" aria-label="Type d'offre">
@@ -233,10 +233,10 @@ export function PricingPreview({ full = false }: { full?: boolean }) {
   );
 }
 
-export function StepsSection() {
+export function StepsSection({ keyword = siteConfig.keyword }: { keyword?: string }) {
   return (
     <section className="section section-muted">
-      <SectionHeading eyebrow="Installation" title="Un parcours simple en trois etapes" />
+      <SectionHeading eyebrow="Installation" title={`${keyword} – un parcours simple en trois etapes`} />
       <div className="steps-grid">
         {steps.map((step, index) => (
           <article className="step-card reveal" key={step.title}>
@@ -251,10 +251,10 @@ export function StepsSection() {
   );
 }
 
-export function DevicesSection() {
+export function DevicesSection({ keyword = siteConfig.keyword }: { keyword?: string }) {
   return (
     <section className="section">
-      <SectionHeading eyebrow="Compatibilite" title="Une experience pensee pour tous les ecrans" />
+      <SectionHeading eyebrow="Compatibilite" title={`${keyword} – une experience pensee pour tous les ecrans`} />
       <div className="device-grid">
         {devices.map((device) => (
           <div className="device-pill reveal" key={device}>
@@ -266,12 +266,12 @@ export function DevicesSection() {
   );
 }
 
-export function TrustSection() {
+export function TrustSection({ keyword = siteConfig.keyword }: { keyword?: string }) {
   return (
     <section className="trust-panel reveal">
       <div>
-        <span className="eyebrow">Positionnement</span>
-        <h2>Un site IPTV premium qui evite les raccourcis risqués</h2>
+        <span className="eyebrow">Notre service</span>
+        <h2>{keyword} – un service pense pour les foyers en France</h2>
       </div>
       <ul>
         {trustBullets.map((item) => (
@@ -284,10 +284,10 @@ export function TrustSection() {
   );
 }
 
-export function FAQSection() {
+export function FAQSection({ keyword = siteConfig.keyword }: { keyword?: string }) {
   return (
     <section className="section">
-      <SectionHeading eyebrow="FAQ" title="Questions frequentes" />
+      <SectionHeading eyebrow="FAQ" title={`${keyword} – questions frequentes`} />
       <div className="faq-list">
         {faqs.map((faq) => (
           <details className="faq-item reveal" key={faq.question}>
@@ -300,53 +300,61 @@ export function FAQSection() {
   );
 }
 
+function sendOnWhatsApp(event: React.FormEvent<HTMLFormElement>) {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const phone = data.get("telephone");
+  const message = `Bonjour, je suis ${data.get("nom")}.${phone ? ` Telephone : ${phone}.` : ""}\n${data.get("message")}`;
+  window.open(getWhatsAppUrl(message), "_blank", "noopener,noreferrer");
+}
+
 export function ContactPanel() {
   return (
     <section className="section contact-layout">
       <div>
         <span className="eyebrow">Contact</span>
-        <h1>Contactez-nous</h1>
+        <h1>Contact IPTV Premium – contactez-nous</h1>
         <p>
-          Cette page est prete pour vos coordonnees finales. Le formulaire est visuel pour la v1,
-          sans API ni envoi automatique.
+          Une question, une demande d'essai ou un pack a commander ? Remplissez le formulaire : votre
+          message s'ouvre dans WhatsApp, il ne vous reste plus qu'a l'envoyer.
         </p>
         <div className="contact-methods">
           <span>
             <Mail size={18} /> {siteConfig.email}
           </span>
           <span>
-            <Send size={18} /> WhatsApp sera ajoute plus tard
+            <Send size={18} /> WhatsApp : {siteConfig.whatsapp}
           </span>
         </div>
       </div>
-      <form className="contact-form" onSubmit={(event) => event.preventDefault()}>
+      <form className="contact-form" onSubmit={sendOnWhatsApp}>
         <label>
           Nom
-          <input placeholder="Votre nom" />
+          <input name="nom" placeholder="Votre nom" autoComplete="name" required />
         </label>
         <label>
           Telephone
-          <input placeholder="+33 ..." />
+          <input name="telephone" type="tel" placeholder="+33 ..." autoComplete="tel" />
         </label>
         <label>
           Message
-          <textarea placeholder="Votre demande" rows={5} />
+          <textarea name="message" placeholder="Votre demande" rows={5} required />
         </label>
         <button className="btn btn-primary" type="submit">
-          Envoi desactive pour v1
+          Envoyer sur WhatsApp
         </button>
       </form>
     </section>
   );
 }
 
-export function FinalCTA() {
+export function FinalCTA({ keyword = siteConfig.keyword }: { keyword?: string }) {
   return (
     <section className="final-cta reveal">
       <div className="final-cta-copy">
-        <span className="eyebrow">Pret pour la suite</span>
-        <h2>Transformez vos visiteurs en prospects avec une presence IPTV premium.</h2>
-        <p>Une page rapide, elegante et prete a recevoir vos tarifs et votre lien WhatsApp final.</p>
+        <span className="eyebrow">Commander</span>
+        <h2>{keyword} – pret a choisir votre pack ?</h2>
+        <p>Dites-nous combien d'appareils vous utilisez et pour quelle duree : nous vous aidons a choisir le bon pack.</p>
       </div>
       <div className="final-cta-action">
         <a className="btn btn-primary" href="/contactez-nous">
