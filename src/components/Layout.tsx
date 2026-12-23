@@ -1,7 +1,8 @@
 import { Menu, MessageCircle, Moon, Sparkles, Sun, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { motion } from "motion/react";
 import { getWhatsAppUrl, navItems, siteConfig } from "../data/site";
+import { currentTheme, type Theme } from "../lib/theme";
 
 type LayoutProps = {
   children: React.ReactNode;
@@ -9,20 +10,21 @@ type LayoutProps = {
 
 export function Layout({ children }: LayoutProps) {
   const [open, setOpen] = useState(false);
-  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [theme, setTheme] = useState<Theme>(currentTheme);
+
+  useLayoutEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+  }, [theme]);
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem("theme");
-    const initialTheme = savedTheme === "light" ? "light" : "dark";
-    setTheme(initialTheme);
-    document.documentElement.setAttribute("data-theme", initialTheme);
+    const timer = window.setInterval(() => setTheme(currentTheme()), 60_000);
+    return () => window.clearInterval(timer);
   }, []);
 
   const toggleTheme = () => {
     const nextTheme = theme === "dark" ? "light" : "dark";
+    sessionStorage.setItem("theme", nextTheme);
     setTheme(nextTheme);
-    document.documentElement.setAttribute("data-theme", nextTheme);
-    localStorage.setItem("theme", nextTheme);
   };
 
   useEffect(() => {

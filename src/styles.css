@@ -1417,6 +1417,15 @@ textarea {
   padding: 28px;
 }
 
+.contact-form .form-note {
+  margin: 0;
+  font-size: 13px;
+}
+
+.form-note a {
+  text-decoration: underline;
+}
+
 .contact-form label {
   display: grid;
   gap: 8px;

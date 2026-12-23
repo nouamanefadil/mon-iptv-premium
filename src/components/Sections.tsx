@@ -343,6 +343,10 @@ export function ContactPanel() {
         <button className="btn btn-primary" type="submit">
           Envoyer sur WhatsApp
         </button>
+        <p className="form-note">
+          Vos donnees servent uniquement a traiter votre demande et sont transmises via WhatsApp. Pour en savoir plus
+          et exercer vos droits, consultez la <a href="/confidentialite">politique de confidentialite</a>.
+        </p>
       </form>
     </section>
   );

@@ -562,84 +562,91 @@ function LegalPage({ type }: { type: "mentions" | "conditions" | "confidentialit
     confidentialite: {
       path: "/confidentialite",
       title: "Politique de confidentialite",
-      intro: "Politique de confidentialite expliquant comment Mon IPTV Premium traite les donnees personnelles des visiteurs.",
+      intro: "Comment Mon IPTV Premium traite vos donnees personnelles et comment exercer vos droits (RGPD).",
       sections: [
         {
           heading: "Responsable du traitement",
           paragraphs: [
-            "Le responsable du traitement est Mon IPTV Premium.",
-            "Contact : contact@moniptvpremium.fr.",
-            "Les informations administratives completes du responsable devront etre ajoutees avant la publication commerciale."
+            "Le responsable du traitement est Mon IPTV Premium, editeur du site moniptvpremium.fr. Son identite et son adresse figurent dans les mentions legales.",
+            "Pour toute question sur vos donnees personnelles : contact@moniptvpremium.fr.",
+            "Cette politique applique le Reglement general sur la protection des donnees (RGPD, UE 2016/679) et la loi Informatique et Libertes."
           ]
         },
         {
           heading: "Donnees collectees",
           paragraphs: [
-            "Dans sa version actuelle, le site ne transmet pas le formulaire de contact a une API et ne stocke pas automatiquement les donnees client dans un tableau de bord.",
-            "Lorsque les moyens de contact seront actives, Mon IPTV Premium pourra collecter les informations communiquees volontairement par l'utilisateur : nom, telephone, email, message, offre souhaitee, nombre d'appareils et duree du pack.",
-            "Des donnees techniques standards peuvent etre traitees par l'hebergeur ou les outils de securite : adresse IP, type de navigateur, pages consultees, date et heure de consultation."
+            "Formulaire de contact : nom, message et, si vous le souhaitez, numero de telephone. Le nom et le message sont necessaires pour vous repondre. Le site n'enregistre pas ces informations : il ouvre WhatsApp avec votre message prepare, et rien ne nous parvient tant que vous ne l'envoyez pas.",
+            "Commande : le bouton Commander prepare un message WhatsApp avec le pack, la duree, le nombre d'appareils et le prix choisis. En nous ecrivant, vous nous communiquez aussi votre numero et votre nom de profil WhatsApp.",
+            "Email : votre adresse et le contenu de votre message si vous nous ecrivez directement.",
+            "Donnees techniques traitees par l'hebergeur pour faire fonctionner et securiser le site : adresse IP, type de navigateur, pages consultees, date et heure de consultation."
           ]
         },
         {
           heading: "Finalites du traitement",
           paragraphs: [
-            "Les donnees peuvent etre utilisees pour repondre aux demandes de contact, preparer une commande, assurer le support client, gerer une reclamation et ameliorer le site.",
-            "Les donnees ne sont pas vendues a des tiers.",
-            "Aucune prise de decision automatisee produisant des effets juridiques n'est prevue dans la version actuelle du site."
+            "Vos donnees servent a repondre a vos demandes, preparer et suivre votre commande, assurer le support client, gerer les reclamations et securiser le site.",
+            "Elles ne sont pas vendues et ne servent pas a de la publicite ciblee.",
+            "Aucune decision automatisee produisant des effets juridiques n'est prise a partir de vos donnees."
           ]
         },
         {
           heading: "Base legale",
           paragraphs: [
-            "Le traitement peut etre fonde sur l'execution de mesures precontractuelles lorsque l'utilisateur demande une information ou une offre.",
-            "Il peut egalement etre fonde sur l'interet legitime de Mon IPTV Premium pour assurer la securite du site, repondre aux demandes et conserver une preuve des echanges.",
-            "Lorsque des cookies non essentiels ou des outils analytiques seront ajoutes, le consentement de l'utilisateur devra etre recueilli lorsque la loi l'exige."
+            "Demandes d'information, commandes et support : execution d'un contrat ou de mesures precontractuelles prises a votre demande (article 6.1.b du RGPD).",
+            "Securite du site et preuve des echanges : interet legitime de Mon IPTV Premium (article 6.1.f du RGPD).",
+            "Conservation des pieces comptables : obligation legale (article 6.1.c du RGPD)."
           ]
         },
         {
           heading: "Duree de conservation",
           paragraphs: [
-            "Les donnees de contact seront conservees pendant la duree necessaire au traitement de la demande puis archivees selon les obligations applicables.",
-            "Les donnees liees a une commande pourront etre conservees le temps necessaire a la gestion commerciale, au support, a la comptabilite et a la preuve des transactions.",
-            "Les durees definitives devront etre ajustees selon les outils reellement utilises."
+            "Demandes sans commande : le temps necessaire pour y repondre et assurer le suivi de l'echange.",
+            "Commandes : pendant la duree de l'abonnement, puis pendant les durees imposees par les obligations comptables et les delais legaux de reclamation.",
+            "Vous pouvez demander l'effacement de vos donnees avant ces echeances, sauf lorsque la loi impose de les conserver."
           ]
         },
         {
           heading: "Destinataires",
           paragraphs: [
-            "Les donnees peuvent etre accessibles aux personnes chargees du traitement des demandes et du support client.",
-            "Des prestataires techniques peuvent intervenir pour l'hebergement, la securite, la messagerie, le paiement ou les outils de contact, dans la limite de leur mission.",
-            "Si un service tiers comme WhatsApp, un prestataire de paiement ou un outil d'analyse est utilise, ses propres conditions peuvent s'appliquer."
+            "Les personnes chargees de repondre aux demandes et du support client.",
+            "L'hebergeur du site et le fournisseur de messagerie, dans la limite de leur mission.",
+            "WhatsApp, lorsque vous choisissez de nous ecrire par ce moyen. WhatsApp traite alors vos donnees selon sa propre politique de confidentialite."
+          ]
+        },
+        {
+          heading: "Transferts hors de l'Union europeenne",
+          paragraphs: [
+            "WhatsApp appartient au groupe Meta et peut transferer des donnees hors de l'Union europeenne selon les garanties decrites dans sa politique de confidentialite.",
+            "Si vous preferez ne pas utiliser WhatsApp, vous pouvez nous ecrire a contact@moniptvpremium.fr."
           ]
         },
         {
           heading: "Cookies",
           paragraphs: [
-            "La version actuelle du site peut utiliser le stockage local du navigateur pour memoriser le choix du theme clair ou sombre.",
-            "Ce stockage sert uniquement au confort d'affichage et ne transmet pas d'information commerciale a Mon IPTV Premium.",
-            "Si des cookies de mesure d'audience, de publicite ou de suivi sont ajoutes plus tard, une information claire et un mecanisme de consentement devront etre mis en place."
+            "Le site n'utilise pas de cookies de mesure d'audience, de publicite ou de suivi.",
+            "Le theme clair ou sombre s'adapte a l'heure et au fuseau horaire de votre appareil, sans geolocalisation. Si vous le changez, votre choix est memorise dans le stockage de session de votre navigateur et s'efface lorsque vous fermez l'onglet. Cette information reste sur votre appareil, ne nous est pas transmise et ne necessite pas de consentement."
           ]
         },
         {
-          heading: "Droits des utilisateurs",
+          heading: "Vos droits",
           paragraphs: [
-            "Conformement aux regles applicables en matiere de protection des donnees, l'utilisateur peut demander l'acces, la rectification, l'effacement, la limitation ou l'opposition au traitement de ses donnees.",
-            "L'utilisateur peut exercer ses droits en ecrivant a contact@moniptvpremium.fr.",
-            "L'utilisateur peut egalement introduire une reclamation aupres de l'autorite de protection des donnees competente si necessaire."
+            "Vous disposez d'un droit d'acces, de rectification, d'effacement, de limitation, d'opposition et de portabilite de vos donnees. Vous pouvez aussi definir des directives sur leur sort apres votre deces.",
+            "Pour exercer ces droits, ecrivez a contact@moniptvpremium.fr. Une reponse vous est apportee dans un delai d'un mois, qui peut etre prolonge de deux mois pour une demande complexe.",
+            "Si vous estimez que vos droits ne sont pas respectes, vous pouvez deposer une reclamation aupres de la CNIL sur www.cnil.fr."
           ]
         },
         {
           heading: "Securite",
           paragraphs: [
-            "Mon IPTV Premium s'engage a mettre en oeuvre des mesures raisonnables pour proteger les donnees contre l'acces non autorise, la perte, l'alteration ou la divulgation.",
+            "Mon IPTV Premium met en oeuvre des mesures raisonnables pour proteger les donnees contre l'acces non autorise, la perte, l'alteration ou la divulgation. Le site est accessible en connexion chiffree (HTTPS).",
             "Aucune transmission sur internet ne peut toutefois etre garantie comme totalement securisee."
           ]
         },
         {
           heading: "Mise a jour",
           paragraphs: [
-            "La presente politique pourra etre mise a jour afin de refleter les changements du site, des services, des outils techniques ou des obligations legales.",
-            "Derniere mise a jour : 19 mai 2026."
+            "La presente politique peut etre mise a jour afin de refleter les changements du site, des services ou des obligations legales.",
+            "Derniere mise a jour : 23 decembre 2026."
           ]
         }
       ]
