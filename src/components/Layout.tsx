@@ -10,7 +10,10 @@ type LayoutProps = {
 
 export function Layout({ children }: LayoutProps) {
   const [open, setOpen] = useState(false);
-  const [theme, setTheme] = useState<Theme>(currentTheme);
+  const [theme, setTheme] = useState<Theme>("dark");
+
+  // Set before paint rather than during render, so the first render matches the prerendered HTML.
+  useLayoutEffect(() => setTheme(currentTheme()), []);
 
   useLayoutEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);

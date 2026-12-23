@@ -30,8 +30,8 @@ const descriptions = {
   sitemap: "Plan du site Mon IPTV Premium: acces rapide aux pages principales, aux offres IPTV, au contact et aux informations legales."
 };
 
-export default function App() {
-  const path = window.location.pathname.replace(/\/$/, "") || "/";
+export default function App({ path: pathname }: { path: string }) {
+  const path = pathname.replace(/\/$/, "") || "/";
 
   return (
     <Layout>
